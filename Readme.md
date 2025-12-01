@@ -1,5 +1,3 @@
-<img style="margin-top: 10px" src="./wallpaper.gif" width="100%" height="auto">
-
 # HackTaika 🐦
 
 ## Птичья Стая цифровой разработки
